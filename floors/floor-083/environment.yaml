@@ -7,7 +7,7 @@ strata_act: 8
 steel_visibility_percent: 80
 human_curator: "@sanxian-4348"
 ai_assisted: true
-ai_role: "參照第 80 層高空低壓基準與十幕總綱推算氣壓、溫度與五感參數，待層主逐項審校"
+ai_role: "參照第 80 層高空低壓基準與十幕總綱推算氣壓、溫度與五感參數，經層主逐項審校"
 
 physics:
   gravity_m_s2: 9.81
