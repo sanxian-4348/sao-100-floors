@@ -11,8 +11,8 @@ recommended_level: "104-107"
 biome: "高空鋼殼內壁城塞、黃銅轉子鎖街區、齒輪風道主軸與外殼檢修夾層"
 ai_assisted: true
 human_curator: "@sanxian-4348"
-human_review: pending
-ai_role: "依層主選定的主題（轉子密碼鎖、換鎖、重放攻擊、社交工程）協助撰寫地圖、主線、Boss 機制與環境參數初稿，待層主逐字審校"
+human_review: completed
+ai_role: "依層主選定的主題（轉子密碼鎖、換鎖、重放攻擊、社交工程）協助撰寫地圖、主線、Boss 機制與環境參數初稿，經層主逐字審校"
 ---
 
 # 第 083 層｜密鑰之層與千鎖堡
